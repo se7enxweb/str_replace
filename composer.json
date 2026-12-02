@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/str_replace",
     "description": "eZ Publish Legacy extension which provides the ezstr_replace template operator, wrapping PHP's native str_replace() for use directly in eZ Publish templates.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "template operator", "str_replace", "string replace", "extension" ],
     "homepage": "https://github.com/se7enxweb/str_replace",
     "license": "GPL-2.0-or-later",
@@ -20,9 +20,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=5.0.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "str_replace",
         "ezpublish-legacy-extension-name": "str_replace"
     }
 }
