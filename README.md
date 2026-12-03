@@ -99,3 +99,5 @@ This file may be distributed and/or modified under the terms of the **GNU Genera
 This file is provided AS IS with NO WARRANTY OF ANY KIND, INCLUDING THE WARRANTY OF DESIGN, MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE.
 
 The GNU General Public License (GPL) is available at [http://www.gnu.org/copyleft/gpl.html](http://www.gnu.org/copyleft/gpl.html).
+
+**Official status:** Officially Approved for Exponential 6.
